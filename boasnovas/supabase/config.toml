@@ -1,0 +1,10 @@
+project_id = "agxwdsvfoowkbqknompw"
+
+[functions.admin-create-user]
+verify_jwt = true
+
+[functions.set-first-password]
+verify_jwt = false
+
+[functions.admin-set-user-active]
+verify_jwt = true
